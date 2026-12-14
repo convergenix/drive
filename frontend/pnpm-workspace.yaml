@@ -1,7 +1,21 @@
+# pnpm 11 reads settings here (it ignores the "pnpm" block in package.json).
+allowBuilds:
+  '@parcel/watcher': false
+  '@swc/core': false
+  canvas: false
+  core-js: false
+  esbuild: true
+  vue-demi: false
+
 ignoredBuiltDependencies:
+  - "@parcel/watcher"
   - "@swc/core"
+  - canvas
   - core-js
   - vue-demi
 
 onlyBuiltDependencies:
   - esbuild
+
+overrides:
+  yjs: 13.6.27
